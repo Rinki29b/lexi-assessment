@@ -113,4 +113,4 @@ def get_cases_by_respondent(state: str, commission: str, search_value: str):
             "respondent_advocate": "Adv. Sharma",
             "document_link": "https://e-jagriti.gov.in/.../case456"
         }
-    ]
+    ] 
